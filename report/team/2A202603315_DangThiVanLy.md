@@ -1,4 +1,4 @@
-﻿# Báo cáo cá nhân Day 22 OMS
+# Báo cáo cá nhân Day 22 OMS
 
 ## Phần việc phụ trách
 
