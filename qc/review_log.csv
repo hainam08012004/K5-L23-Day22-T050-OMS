@@ -1,0 +1,13 @@
+image,issue,status,reason,reviewer
+d22_wb11.jpg,E_SEAT_LAYOUT prelabel S1 (faf3e914a3845084-b1) va sot person S5,fixed,Sua seat S1 thanh S3 theo seat map zoe_rear_v1 va bo sung person S5 (faf3e914a3845084-b2); Pass 1 va Pass 2 khop 100%.,Nguyễn Hải Nam
+d22_wb12.jpg,E_SCHEMA thieu belt va prelabel gan nham thung carton S5 thanh person,fixed,Doi thung carton S5 sang item va bo sung belt=not_fastened cho person S3.,Nguyễn Hải Nam
+d22_wb13.jpg,IAA bat dong belt tren be S3 (not_fastened vs unknown) va sot child trong noi o prelabel,fixed,Bo sung person age=child (b3c031e8f6ed0651-b2) voi can_review=true; chot belt=unknown do vung nguc trong noi toi bi che khuat.,Nguyễn Hải Nam
+d22_wb14.jpg,R_DUP_SEAT prelabel co 2 box person trung nhau tren S3,fixed,Xoa box trung lap trong work_noisy.xml de giu duy nhat 1 person tren S3.,Nguyễn Hải Nam
+d22_wb19.jpg,E_SCHEMA thieu belt va prelabel gan nham balo S3 thanh person,fixed,Doi balo S3 sang item va dien belt=not_fastened cho person S5.,Nguyễn Hải Nam
+d22_wb04.jpg,R_PENDING can_review=true tren tre em S3 (92258c17549c4aac-b2),confirmed,Xac nhan tre em ngoi tren child_seat S3 qua anh va pose; giu can_review=true.,Nguyễn Hải Nam
+d22_wb05.jpg,R_PENDING can_review=true tren tre so sinh S3 (34a27eb5dca8b327-b2),confirmed,Xac nhan tre so sinh trong noi S3; giu can_review=true.,Nguyễn Hải Nam
+d22_wb08.jpg,R_PENDING can_review=true tren tre S3 (845c2db7baf30990-b2) va doi chieu Pass 1 vs Pass 2,confirmed,Pass 1 va Pass 2 khop 100% OMS (S3 child + S5 adult) va Pose 2 skeleton; giu can_review=true.,Nguyễn Hải Nam
+d22_wb15.jpg,R_PENDING can_review=true tren tre S5 (1d68e48fb28ae4c4-b3) sua tu prelabel adult,confirmed,Xac nhan tre ngoi tren child_seat S5 sau khi sua tu prelabel adult va bo sung child_seat; Pass 1 va Pass 2 khop.,Nguyễn Hải Nam
+d22_wb17.jpg,R_PENDING can_review=true tren tre S3 (6ff1d6acf6ed5832-b2) va child_seat trong S5,confirmed,Xac nhan tre S3 va child_seat trong S5; Pass 1 va Pass 2 khop 100%; giu can_review=true.,Nguyễn Hải Nam
+d22_wb18.jpg,R_PENDING can_review=true tren tre S3 (7056a4b8651142f5-b2) va ghe tre rat toi o S5,confirmed,Xac nhan tre S3 (giu can_review=true) va child_seat trong mau den o S5 (7056a4b8651142f5-b3) qua kiem tra luma-scan.,Nguyễn Hải Nam
+d22_wb20.jpg,R_PENDING can_review=true tren tre S5 (899305b791615060-b3) va doi chieu Pose Pass 1 vs Pass 2,confirmed,Xac nhan tre S5 (giu can_review=true) va child_seat trong S3; Pose S5 khop 17/17 diem giua 2 luot.,Nguyễn Hải Nam

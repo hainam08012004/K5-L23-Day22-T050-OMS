@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"20 person trên 20 ảnh d22_wb01–wb20 đều có box (gồm 8 trẻ: wb04/92258c17549c4aac-b2, wb05/34a27eb5dca8b327-b2, wb08/845c2db7baf30990-b2, wb13/b3c031e8f6ed0651-b2, wb15/1d68e48fb28ae4c4-b3, wb17/6ff1d6acf6ed5832-b2, wb18/7056a4b8651142f5-b2, wb20/899305b791615060-b3).",Nguyễn Hải Nam
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"15 child_seat trên các ảnh có ghế trẻ, bao gồm cả ghế trống như wb06 (4764e3b7dcf40ef0-b1), wb07, wb09, wb16, wb17, wb18 (7056a4b8651142f5-b3 rất tối ở S5), wb20.",Nguyễn Hải Nam
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Toàn bộ 44 box dùng đúng S3/S4/S5/floor theo zoe_rear_v1 (0 lỗi E_SEAT_LAYOUT, 0 lỗi R_DUP_SEAT; đã sửa S1->S3 ở wb11/faf3e914a3845084-b1 và xóa box trùng ở wb14).",Nguyễn Hải Nam
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"8/8 trẻ em (ngồi trên child_seat) đều đặt age=child và can_review=true (0 R_CHILD_REVIEW_FLAG; 8 R_PENDING đã được đối chiếu xác nhận trên ảnh).",Nguyễn Hải Nam
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Các ca thấy dây đai treo dọc cột xe (vd wb01/e8e680bd647e83b3-b1, wb02/ec4606aa0b22007a-b1) đặt not_fastened; wb13/b3c031e8f6ed0651-b2 chốt unknown do nôi tối che khuất vùng dây.",Nguyễn Hải Nam
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"9 box item (balo, túi, thùng carton, vật thể sàn) đều >= 20 px (0 R_SMALL_ITEM) và không gán phần cố định của xe; đã sửa thùng/balo ở wb12, wb13, wb16, wb19.",Nguyễn Hải Nam
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"0 lỗi E_BBOX; đã đối chiếu visual overlay 20 ảnh và nới/chỉnh khít wb08 (S5), wb10 (floor+S5), wb13 (S3), wb15 (S5), wb20 (S5); cờ occluded khớp vùng bị khuất.",Nguyễn Hải Nam
+8,Đã lưu và export XML đủ thuộc tính?,yes,"4 XML (before/after oms.xml & pose.xml) đúng chuẩn CVAT for images 1.1, đã strip-metadata, 0 E_SCHEMA và qua toàn bộ verify-submission.",Nguyễn Hải Nam
